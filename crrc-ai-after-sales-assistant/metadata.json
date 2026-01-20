@@ -1,0 +1,8 @@
+{
+  "name": "CRRC AI After-Sales Assistant",
+  "description": "Intelligent fault diagnosis and financial service linkage platform for railway maintenance.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
